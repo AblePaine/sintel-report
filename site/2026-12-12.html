@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Daily Intel Report — Saturday, December 12, 2026 (evening edition) — sintel</title>
+<style>
+:root{
+  --bg:#0d1015; --panel:#141922; --text:#e8ebf0; --muted:#98a2b3;
+  --accent:#f0a832; --accent-dim:rgba(240,168,50,.12);
+  --link:#8ab8ff; --border:#232b38; --code:#0a0d12;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:Georgia,'Times New Roman',serif; font-size:18px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px; margin:0 auto; padding:0 22px}
+.site-head{
+  border-bottom:1px solid var(--border); padding:20px 0; margin-bottom:34px;
+  display:flex; align-items:baseline; justify-content:space-between;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+.brand{font-weight:800; font-size:20px; letter-spacing:.5px; color:var(--text); text-decoration:none}
+.brand span{color:var(--accent)}
+.tag{color:var(--muted); font-size:13px; margin-left:10px}
+.site-head a.nav{color:var(--muted); font-size:14px; text-decoration:none}
+.site-head a.nav:hover{color:var(--accent)}
+h1{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:30px; line-height:1.3; margin:6px 0 4px; letter-spacing:-.3px;
+}
+.dateline{color:var(--muted); font-size:14px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; margin-bottom:30px}
+h2{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:21px; margin:38px 0 10px; letter-spacing:-.2px; scroll-margin-top:18px;
+}
+h2 .anchor{color:var(--border); text-decoration:none; margin-left:8px; font-size:15px}
+h2:hover .anchor{color:var(--accent)}
+p{margin:0 0 16px}
+ul{margin:0 0 18px; padding-left:24px}
+li{margin-bottom:12px}
+li::marker{color:var(--accent)}
+a{color:var(--link); text-decoration:none; border-bottom:1px dotted rgba(138,184,255,.45)}
+a:hover{border-bottom-style:solid}
+strong{color:#fff}
+.edge-signal{
+  background:var(--accent-dim); border:1px solid rgba(240,168,50,.35);
+  border-left:4px solid var(--accent); border-radius:10px;
+  padding:20px 22px; margin:34px 0;
+}
+.edge-signal h2{margin-top:0; color:var(--accent)}
+.edge-signal p:last-child{margin-bottom:0}
+.edition-card{
+  display:block; border:1px solid var(--border); border-radius:12px;
+  padding:20px 22px; margin-bottom:18px; text-decoration:none; border-bottom:1px solid var(--border);
+  background:var(--panel); transition:border-color .15s;
+}
+a.edition-card:hover{border-color:var(--accent)}
+.edition-card .ed-date{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:13px; color:var(--accent); text-transform:uppercase; letter-spacing:1px}
+.edition-card h2{margin:8px 0 6px; color:var(--text)}
+.edition-card p{color:var(--muted); font-size:15px; margin:0; line-height:1.6}
+.site-foot{
+  border-top:1px solid var(--border); margin-top:50px; padding:22px 0 40px;
+  color:var(--muted); font-size:13px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+@media (max-width:640px){ body{font-size:16px} h1{font-size:24px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-head">
+    <div><a class="brand" href="index.html">sintel<span>.</span></a><span class="tag">daily intel report</span></div>
+    <a class="nav" href="index.html">all editions</a>
+  </header>
+  <main>
+    <h1>Daily Intel Report — Saturday, December 12, 2026 (evening edition)</h1>
+    <div class="dateline">Saturday, December 12, 2026</div>
+<p>Note on inputs: the Gemini morning scan file was missing for today, so this edition ran on the Grok scan plus direct verification; two Grok scan leads turned out to be older items recirculating (dated correctly below); no flagged items were waiting in the flags folder, and nothing new was shared in the Intel chat today.</p>
+<h2 id="past-24h-overview">Past 24h overview<a class="anchor" href="#past-24h-overview">#</a></h2>
+<ul><li><strong>PostHog was breached through its own MCP server — and the loot was 329 plaintext AI provider keys sitting in traces.</strong> PostHog&#x27;s disclosure (December 11, advisory PSA-2026-00003) describes an attacker inside December 6–8: a bug in PostHog&#x27;s own MCP server let requests reach internal services, a SQL injection in a deprecated internal endpoint followed, then a validation bug raised account access. The attacker searched a data warehouse and 14 days of query logs and internal AI traces for secrets, and found them in plain text — 329 third-party AI provider keys (Google 250, OpenAI 26, Anthropic 25, Groq 13, OpenRouter 12, xAI 3), all since revoked with the providers. Names and emails of 321 customers were viewed, fewer than 0.5% of organisations were affected, and 2,365 owners/admins were told to replace keys saved in AI Observability settings by hand. PostHog says the attacker read its public open-source code to find the flaws. The lesson is structural: agent traces and LLM logs have quietly become a credential store, and most stacks treat them as harmless telemetry. (<a href="https://posthog.com/blog/posthog-attack-dec-2026">PostHog</a>)</li><li><strong>The flagship rollout widened; the safety story stayed Anthropic&#x27;s.</strong> GPT-6.3 Astra (launched December 11) reached general availability on Amazon Bedrock and in GitHub Copilot in December 12 roundups, keeping the $8/$40 per-million-token API pricing. OpenAI also reported that Mozilla&#x27;s agentic workflow using GPT-6 Cyber with the Codex SDK found 146 Firefox bugs in about three weeks — a concrete, checkable security-research result rather than a benchmark claim. On the Anthropic side there was no new announcement today beyond the December 10 risk-report update covered yesterday; the next dated item is December 17, when Claude Duet auto-enables in Team workspaces unless owners opt out. (<a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5Mac</a>, <a href="https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/">MacRumors</a>)</li><li><strong>Two &quot;new&quot; open models in the morning scan were recirculated — and the real drops were vertical.</strong> Amazon Ergo is real but launched December 1 at re:Invent, not this week: a 1.1-trillion-parameter MoE with ~55B active, 1M-token context, day-one vLLM/SGLang support, and a custom Amazon open-weights licence whose sharp edge is a clause requiring a separate agreement for a Model-as-a-Service business grossing over $20M a year. The genuine December 11 open drops were narrower and arguably more useful: Cloudflare&#x27;s Clef 2 (Apache 2.0), a decision model returning typed probabilities over text and up to 32 images in ~100ms at $0.24 per million input tokens on Workers AI; Grafana&#x27;s O11y-1 Flash (Apache 2.0), a 27B observability fine-tune built to drive the Grafana MCP server, with a public, re-runnable bench; Thinking Machines&#x27; Inkling 2 Mini Base (Apache 2.0), a 26.4B looped-MoE base checkpoint sized for LoRA fine-tuning on a 32GB machine; and Zyphra&#x27;s ZAYA1.5-8B-Diffusion (Apache 2.0, vendor-reported figures). The pattern holds: frontier scale makes headlines, vertical Apache-2.0 models make products. (<a href="https://huggingface.co/Amazon-FMR/Ergo">Hugging Face — Ergo</a>, <a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/">Cloudflare</a>, <a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">Grafana</a>)</li><li><strong>Agent payments are infrastructure now — and the volume headline needs an asterisk.</strong> AWS AgentCore Payments recirculated in today&#x27;s chatter, but it went generally available on August 18, not this week: agents pay for APIs, MCP servers and content via x402 and Stripe&#x27;s Machine Payment Protocol, with Coinbase/Privy wallets, session spend caps checked before signing, and credentials the agent never sees. The fresh data point is in the x402 trackers themselves: cumulative payments stand at ~213.8 million / $44.4M, but daily volume roughly halved after December 7, when one facilitator processing ~230k payments a day — 99.9% of them to a single $0.01-median payee — stopped; an independent Base ledger read puts 77% of dollars to one seller. The rails are real and shipping inside AWS; the &quot;agentic commerce volume&quot; headline, so far, is substantially one loop. (<a href="https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale">AWS</a>)</li><li><strong>Google priced the cache, opened the subscription, and put Gemini on faces.</strong> Three dated moves: implicit cache writes on Gemini 4 API models will cost 1.25× base input rates from January 12, 2027 (announced December 11 — a quiet margin change for every agent stack that leans on caching); a trial through January 9 lets an AI Ultra subscription power Gemini 4 inside third-party coding agents (OpenCode, Amp, Pi) — the first time a Google subscription works inside someone else&#x27;s agent; and Gemini-powered eyewear with Samsung went on sale December 10 through Warby Parker (from $395) and Gentle Monster (from $449), audio-only, no lens display. DeepMind also published CANOS grid models (December 11) pairing graph networks with differentiable power-flow solvers to relieve grid congestion in milliseconds. (<a href="https://sobasically.ai/editions/2026-12-12-ai-technology/">Google AI Studio announcement via roundup</a>)</li><li><strong>Email became an agent front door at AWS scale.</strong> Amazon SES Autonomous Replies (December 10) turns outbound mail — order confirmations, newsletters, reminders — into two-way in-thread AI conversations: the reply engine runs on Bedrock AgentCore or a customer&#x27;s own Lambda logic, while SES handles receiving, threading, conversation history and delivery, in all SES regions. The displaced layer is tier-1 support and returns tooling; the new surface is every transactional email a business already sends. (<a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/">AWS</a>)</li><li><strong>Meta published the most honest agent benchmark of the week — its own models mostly fail it.</strong> Meta Superintelligence Labs&#x27; PSIVal (December 11) runs 37 multi-week personal-agent scenarios on a shared simulation clock, with scenarios and graders kept from the training teams. Meta&#x27;s own results: Muse Wonder Full leads its five Muse models at a 27.6% average pass rate at ~$23 per run, and passed all five attempts on only 5.4% of scenarios. No new Muse model launched today; Ember 1.1 (December 8, $0.07/$0.35 per million tokens, free through December 15) and the EU personal-agent launch remain the backdrop. A lab publishing a benchmark its best model fails three times in four is a credibility signal worth more than a leaderboard topper. (<a href="https://sobasically.ai/editions/2026-12-12-ai-technology/">Meta PSIVal via roundup</a>)</li><li><strong>Bitcoin bounced toward $48,000; the tokenized-compute narrative met its own settlement data.</strong> Bitcoin rose ~2.3% on December 12 to roughly $47,700–$48,020, trying to snap a nine-week slide, while spot ETFs posted a second straight outflow day on December 11 (−$197.2M; Fidelity&#x27;s FBTC −$121.4M, BlackRock&#x27;s IBIT −$75.8M) even though the December 7–11 week still netted +$571.3M. One outlier source claiming $64,480 and a $118M inflow contradicts CoinDesk/Farside-based reporting on both price and direction and is treated as unverified. On the standing watch: no new Lowery or Sineni item landed. The nearest echo was Coinbase CEO Brian Armstrong&#x27;s December 11 post calling Bitcoin &quot;a currency based on energy and compute&quot; that AI can trust — set against Chainalysis figures showing x402&#x27;s 138M+ Base transactions settled mostly in USDC, with USDC at over 99% of on-chain agentic commerce. The thesis says compute-money; the live rails, so far, say dollars. (<a href="https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide">CoinDesk</a>)</li><li><strong>Banking watch: routine, no trigger-grade event.</strong> No aggregator breach, no new bank blockade of agent or aggregator access, and no finance adopter named for the WAG authorization standard in the window (its IETF adoption call closes December 21; it remains in beta in Claude Tag and Managed Agents, and covers agents acting for themselves, not delegated banking access). The newest hard reporting remains the early-December liability-shift pattern — Wells Fargo terms making agent transactions customer-authorized, JPMorgan read-only via Plaid — recapped in December 12 explainers. The FDIC GENIUS Act rule covered yesterday stands: effective January 18, 2027, bank-issued stablecoin reserves are the issuer&#x27;s corporate deposits, not pass-through insured to holders. Next dated marker remains December 19 (PNC terms). (<a href="https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act">FDIC</a>)</li><li><strong>Hardware stayed tight; the newest hard prices are early-December surveys, labelled as such.</strong> No December 12 street-price survey landed. The latest verified reads (December 1–3): RTX 5090 street ~$6,499 against a $1,999 MSRP, with the memory shortage as the named driver (GDDR spot prices up roughly 5× since autumn 2025, no relief forecast before late 2027 in those sources); RTX PRO 6000 Blackwell at NVIDIA&#x27;s $16,000 list, cheapest new US listing $16,290 on December 3 against an $8,565 launch price. Treat any fresher-looking number circulating on social as unverified until a dated survey backs it. (<a href="https://www.thundercompute.com/blog/nvidia-rtx-pro-6000-pricing">Thunder Compute</a>)</li><li><strong>Robotics: an image-model lab bought a robot-learning company for nine figures.</strong> Black Forest Labs (the FLUX image models) acquired Zurich&#x27;s mimic robotics on December 10 in a nine-figure deal — exact price undisclosed, &quot;largest robotics startup acquisition in Europe&quot; is the buyer&#x27;s own claim — folding 60+ robot-learning staff into a new robotics division. The strategic read is convergence: a frontier media-model lab deciding it needs physical-world deployment in-house. Smaller items: Matic teased &quot;Droid,&quot; a child-sized two-armed home tidying robot, for a CES debut (teaser only, no price or ship date), and Amazon-owned Fauna&#x27;s 3.5-ft &quot;Sprout&quot; humanoid is reportedly with developers and research institutions, early-stage with fine-motor difficulties in demos. (<a href="https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html">GlobeNewswire</a>)</li><li><strong>Decompile wave: steady traction, one loud unverified claim.</strong> The ai-rebuilds tracker itself has not updated since December 8 (92 projects); the December 12 snapshot for PhotoCraft shows 84,168 stars, +156 in 24 hours and +5,489 in 30 days (tracker figures; the tracker itself cautions it does not audit for bought stars, and no bought-star evidence was found for this one). On consoles: a claimed PS5 firmware 14.40 jailbreak (a December 9 video, backed by one scene name) shows no firmware screen, payload or release — the public, verifiable ceiling remains 13.60 — and nothing new landed for Switch 2 on December 11–12. The Skills Radar&#x27;s newest edition is likewise December 11, not today (rust-anything still leads new projects at 15,999 stars); December 12&#x27;s small real movers in aggregator data are niche tools gaining tens to a few hundred stars, not thousands. (<a href="https://ai-rebuilds.com/">ai-rebuilds</a>)</li></ul>
+<div class="edge-signal">
+<h2 id="edge-signal">Edge signal<a class="anchor" href="#edge-signal">#</a></h2>
+<p><strong>The breach did not come through the model, the prompt, or the agent — it came through the plumbing the agent was given, and the secrets were waiting in the logs.</strong> PostHog&#x27;s attacker chained an MCP server bug, a deprecated endpoint and a validation flaw, then simply searched the traces for keys that users and systems had pasted, logged and forgotten — 329 of them, in plain text. Every stack now racing to give agents more tools, more payments and more inbox access is also, by default, writing a searchable diary of its own credentials. The edge for builders is unglamorous and immediate: whoever treats traces, logs and agent memory as a credential store — scrubbed, scoped, short-lived, or better, never created because the work stayed local — owns the trust position that this week&#x27;s incident just made expensive for everyone else.</p>
+</div>
+  </main>
+  <footer class="site-foot">sintel — evening intel briefing on the AI paradigm shift. Generated from the nightly edition; not indexed while in preview.</footer>
+</div>
+</body>
+</html>
