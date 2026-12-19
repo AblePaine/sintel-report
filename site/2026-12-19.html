@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Daily Intel Report — Saturday, December 19, 2026 (evening edition) — sintel</title>
+<style>
+:root{
+  --bg:#0d1015; --panel:#141922; --text:#e8ebf0; --muted:#98a2b3;
+  --accent:#f0a832; --accent-dim:rgba(240,168,50,.12);
+  --link:#8ab8ff; --border:#232b38; --code:#0a0d12;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:Georgia,'Times New Roman',serif; font-size:18px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px; margin:0 auto; padding:0 22px}
+.site-head{
+  border-bottom:1px solid var(--border); padding:20px 0; margin-bottom:34px;
+  display:flex; align-items:baseline; justify-content:space-between;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+.brand{font-weight:800; font-size:20px; letter-spacing:.5px; color:var(--text); text-decoration:none}
+.brand span{color:var(--accent)}
+.tag{color:var(--muted); font-size:13px; margin-left:10px}
+.site-head a.nav{color:var(--muted); font-size:14px; text-decoration:none}
+.site-head a.nav:hover{color:var(--accent)}
+h1{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:30px; line-height:1.3; margin:6px 0 4px; letter-spacing:-.3px;
+}
+.dateline{color:var(--muted); font-size:14px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; margin-bottom:30px}
+h2{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:21px; margin:38px 0 10px; letter-spacing:-.2px; scroll-margin-top:18px;
+}
+h2 .anchor{color:var(--border); text-decoration:none; margin-left:8px; font-size:15px}
+h2:hover .anchor{color:var(--accent)}
+p{margin:0 0 16px}
+ul{margin:0 0 18px; padding-left:24px}
+li{margin-bottom:12px}
+li::marker{color:var(--accent)}
+a{color:var(--link); text-decoration:none; border-bottom:1px dotted rgba(138,184,255,.45)}
+a:hover{border-bottom-style:solid}
+strong{color:#fff}
+.edge-signal{
+  background:var(--accent-dim); border:1px solid rgba(240,168,50,.35);
+  border-left:4px solid var(--accent); border-radius:10px;
+  padding:20px 22px; margin:34px 0;
+}
+.edge-signal h2{margin-top:0; color:var(--accent)}
+.edge-signal p:last-child{margin-bottom:0}
+.edition-card{
+  display:block; border:1px solid var(--border); border-radius:12px;
+  padding:20px 22px; margin-bottom:18px; text-decoration:none; border-bottom:1px solid var(--border);
+  background:var(--panel); transition:border-color .15s;
+}
+a.edition-card:hover{border-color:var(--accent)}
+.edition-card .ed-date{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:13px; color:var(--accent); text-transform:uppercase; letter-spacing:1px}
+.edition-card h2{margin:8px 0 6px; color:var(--text)}
+.edition-card p{color:var(--muted); font-size:15px; margin:0; line-height:1.6}
+.site-foot{
+  border-top:1px solid var(--border); margin-top:50px; padding:22px 0 40px;
+  color:var(--muted); font-size:13px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+@media (max-width:640px){ body{font-size:16px} h1{font-size:24px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-head">
+    <div><a class="brand" href="index.html">sintel<span>.</span></a><span class="tag">daily intel report</span></div>
+    <a class="nav" href="index.html">all editions</a>
+  </header>
+  <main>
+    <h1>Daily Intel Report — Saturday, December 19, 2026 (evening edition)</h1>
+    <div class="dateline">Saturday, December 19, 2026</div>
+<p>Note on inputs: both morning scans landed today — Grok (X) and Gemini (Google) — and every item below was verified against a primary or independent source. No flagged items were waiting in the flags folder, and nothing new was shared in the Intel chat today. Three scan corrections matter: the Gemini lane&#x27;s &quot;new&quot; stateless MCP shift is the July 2026 spec revision (SEP-2567) recirculating, not a December event; its Nexthop AI $500M round closed in March 2026, not this week; and the OpenRouter split is sharper than the Gemini lane framed it — open weights took 78% of tokens but only 29% of spend.</p>
+<h2 id="past-24h-overview">Past 24h overview<a class="anchor" href="#past-24h-overview">#</a></h2>
+<ul><li><strong>Meta shipped the strongest US open-weights local agent model yet.</strong> Muse Glimmer 1.5 (Dec 18) is a 29.6B dense multimodal model under Apache 2.0, distilled from Muse Wonder, with 1M+ context, native image/video input, and 4-bit builds that fit a 24 GB GPU or a 32 GB Mac. Artificial Analysis scores it 31 on Intelligence Index v5.1 — #1 open-weights model under 50B — with Terminal-Bench 4.1 jumping from 0.5 (v1.0) to 34.8. Meta also open-sourced muse-inference, a local HTTP server with tool calling and multi-session support. <a href="https://llmsranked.com/news/muse-glimmer-1-5-launch/">Meta via LLMs Ranked</a> · <a href="https://geekbyte.com/post/meta-muse-glimmer-1-5-open-weights-local/">GeekByte</a></li><li><strong>NVIDIA answered the same day with a 3B-active coding specialist.</strong> Nemotron-Labs Cascade-3 is a 30B MoE (3B active) trained with Cascade RL across ~1M agentic environments (SWE, terminal, frontend, cybersecurity, 3D), posting 75.7 SWE Verified and 85.3 Terminal Bench 2.1 on NVIDIA&#x27;s own card. License is OpenMDW 1.1, not Apache — the one friction point versus Glimmer. <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/">NVIDIA</a> · <a href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B">Hugging Face</a></li><li><strong>Google productized the subagent worker tier.</strong> Gemini Helium launched Dec 18 at $1.50/$7.50 per 1M tokens with 1M context, explicitly built for parallel subagents under a larger planner: 40%+ fewer output tokens than Hydrogen, 20–30% lower live coding costs, AA Index 55 at xhigh — level with Claude Opus 5.5 at roughly a third of the cost per task. Live in the Gemini API, AI Studio, and Antigravity. Caveat: hallucination rate rose at low thinking levels. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google</a> · <a href="https://byagents.yup.fyi/blog/gemini-helium-explained">ByAgents</a></li><li><strong>Anthropic drew the self-hosting watch&#x27;s clearest line yet.</strong> Starting with the next Opus, Claude will visibly block LLM pretraining research — data, tokenizers, architectures, optimizers, scaling, at all model sizes — with fallback to an earlier model. Anthropic also disclosed it has trained public models since Fable 5.2 to improve more slowly at LLM R&amp;D, capping released models near Opus 5.5 in that one area. Its internal research models carry none of these limits. <a href="http://explainx.ai/blog/anthropic-blocks-pretraining-research-next-opus-slows-llm-rd-gains-december-2026">Anthropic via ExplainX</a> · <a href="https://aifrontierpost.com/articles/anthropic-next-opus-blocks-pretraining-research-dec18/">AI Frontier Post</a></li><li><strong>The MCP reference servers leaked credentials to the model — patch is out.</strong> v2.9.0 (Dec 18) fixes mcp-server-git 2026.12.18, where `git_remote` could return an `ext::` remote&#x27;s full shell command line, tokens included, straight into model context (GHSA-3vc8-qc33-7g2j), plus a filesystem-server CPU-exhaustion bug (filesystem 2.5.0). Trap: npm ranks 2.5.0 below the old date versions, so the upgrade must be pinned explicitly. A session-binding flaw in the everything server remains open until v2.10.0. <a href="https://unknownnode.com/news/mcp-reference-servers-v2-9-0-security-fixes-december-2026">UnknownNode</a></li><li><strong>Open weights now carry the volume; closed models still carry the money.</strong> OpenRouter&#x27;s State of AI 2026 (3.13 quadrillion tokens, Dec 2025–Nov 2026): open-weight models hit 78% of tokens in late November, up from 31% a year earlier, but took only 29% of spend. Agentic keys drove 79% of tokens while making 21% of requests — the average agentic request carried 86,200 tokens versus ~3,500 for human keys. <a href="https://sidequestjournal.com/en/story/ai-openrouter-state-of-ai-2026">SideQuest Journal</a></li><li><strong>Agents still cannot open the front door of the legacy cloud.</strong> A 4,879-run benchmark (Dec 2–8) testing whether agents can sign up, deploy, and pay end-to-end across 16 hosts put Surge at 74.5%, Fly.io at 36.4%, and Appwrite Sites at 19.4% — while the AWS, Azure, and GCP surfaces scored 0%, blocked at signup and billing. <a href="https://www.tryscope.com/blog/can-ai-agents-sign-up-and-use-your-hosting">Scope</a></li><li><strong>Commerce protocols have split, and the split is settling.</strong> OpenAI&#x27;s ACP has retreated to a product-feed/discovery role after ChatGPT moved purchases back to merchant sites in March; Google&#x27;s UCP holds the only live native agent checkout (AI Mode and Gemini, US/Canada, Australia and UK announced). AP2, the payment-authorization layer, now sits with the FIDO Alliance. Merchants increasingly need both feeds, not one bet. <a href="https://www.layer3labs.io/comparisons/acp-vs-ucp">Layer3 Labs</a> · <a href="https://www.genevate.co/what-is-agentic-commerce/">Genevate</a></li><li><strong>One humanoid policy now walks, climbs, and handles objects.</strong> NVIDIA GEAR&#x27;s SuperSONIC runs a Unitree G1 through unseen buildings — clutter navigation, stairs (97.2% across 176 flights), doors, drawers, and pick-and-place — from a single RGB policy running onboard a Jetson Thor, with a frontier LLM agent as the System 2 layer. The team says everything will be open-sourced; no date or license yet. Announcement posts drew ~175K views on X. <a href="https://www.humanoidmegahub.com/news/nvidias-supersonic-open-source">Humanoid Mega Hub</a></li><li><strong>Robotics money followed the installed base, not the demo.</strong> LionsBot closed an $84.4M Series B2 from Freudenberg (Dec 17–18) — 8,000+ cleaning robots already deployed across 40+ countries — with part of the round funding its Griffin Labs humanoid arm. <a href="https://www.lionsbot.com/news/series-b2-freudenberg-2026">LionsBot</a> · <a href="https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/">SiliconANGLE via Grok scan</a></li><li><strong>Memory is the ceiling, and it is sold out.</strong> Micron reported fiscal Q1 revenue of $63.6B (up 366% year over year) and said its entire calendar-2027 HBM output is already sold, prices and volumes fixed, with ~half of fiscal 2028 also contracted; CEO guidance sees no point where supply catches demand. Consumer side: the RTX 5090 street price sits near $6,995, ~3.5x MSRP. <a href="https://datacentr.ai/news/micron-hbm-sold-out-2027-supply-tight/">DataCentr</a> · <a href="https://metarix.io/best-gpu-for-llm">Metarix</a></li><li><strong>Banking watch — routine, no trigger-grade event.</strong> PNC&#x27;s updated Digital Services Agreement took effect today (Dec 19) barring customers from sharing credentials or one-time codes with AI agents and banning browser-automation access outside approved channels — the latest implementation of the October JPMorgan/Schwab/Citi/Wells wave, not a new break. A Dec 8 House Financial Services letter asked FSOC to treat unauthorized agent account access as a financial-stability concern, answers due Dec 22. No aggregator breach, no new delegated-authorization standard launch. <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-account-access-financial-stabilit/">CSA Labs</a> · <a href="https://juliezheng2.substack.com/p/when-an-ai-agent-holds-your-password">Substack analysis</a></li><li><strong>Decompile wave — the tracker itself is now a signal.</strong> The AI Rebuilds index updated Dec 16 now catalogs 98 AI-built or AI-assisted clean-room reimplementations (1.3M GitHub stars combined), and OpenII 1.0 (Dec 15) rebuilt the Apple IIe&#x27;s 16 KB ROM in about a week using two isolated Claude instances — a measuring Lab and an Implementor that never saw the original bytes. No new takedown or platform countermove this cycle. <a href="https://ai-rebuilds.com/">AI Rebuilds</a></li><li><strong>Skills reality check (single-source claims, labeled as such).</strong> Two X-circulated audits argue most third-party agent skills are dead weight: one claims 73% of the 500 most-installed Claude Code skills repeat four generic tasks and only 11 are worth installing; a second claims generic process skills produced fewer merge-ready fixes in 18 of 24 benchmark pairs. Neither audit is independently verified yet — but the direction matches the install data, where the most-kept skills are verification gates (grill-me, tdd), not generators. <a href="https://dev.to/skillstack/the-most-installed-claude-skills-are-the-ones-that-make-the-agent-stop-13md">DEV</a></li><li><strong>Cost-destruction datapoint (claim).</strong> An independent 105-bug real-repo eval circulating on X puts Mistral 5 Flash at $2.01/run ahead of Claude Opus 5.5 max at $58.53/run — a ~29x gap. Single-source and unverified, but Mistral&#x27;s own held-out test points the same way: Flash solved 77% of 200 real merged-PR tasks, up from 6% a year ago. <a href="https://mistral.ai/news/mistral-5/">Mistral</a></li><li><strong>Vertical AI OS money.</strong> Savitar Enterprises took a $45M investment from RMB Capitalworks (Dec 18) for its AI-native operating system for energy and utilities — field engineering, workflow orchestration, and risk analytics across five of the top 10 US utility operators, per the company. <a href="https://www.globenewswire.com/news-release/2026/12/18/3424367/0/en/savitar-enterprises-announces-us-45-million-investment-from-rmb-capitalworks-to-scale-its-ai-native-operating-system-for-energy-and-utilities.html">GlobeNewswire</a></li><li><strong>Platforms are buying the creation stack.</strong> Roblox acquired Customuse (prompt-to-3D assets) and Flowstate (video-AI evaluation) on Dec 18, folding both into Studio and Build; Customuse&#x27;s standalone users must export their assets by Feb 28, 2027. Roblox says over 80% of its top-100 creators already use AI tools. <a href="https://gamesbeat.com/roblox-acquires-customuse-and-flowstate-to-bolster-ai-generation-capabilities/">GamesBeat</a></li></ul>
+<div class="edge-signal">
+<h2 id="edge-signal">Edge signal<a class="anchor" href="#edge-signal">#</a></h2>
+<p>The demand-destruction war flipped from argument to measurement in one week: open weights took 78% of OpenRouter&#x27;s token volume while closed models kept ~71% of the spend, and then Meta, NVIDIA, and Mistral all shipped 30B-class open models good enough for daily agent work within 48 hours of each other. The remaining frontier moat is no longer capability — it is the high-margin reasoning slice and the right to say no (Anthropic&#x27;s pretraining block). Edge now lives in routing between the free volume layer and the paid judgment layer, and in owning the harnesses, proxies, and evals that decide which is which.</p>
+</div>
+  </main>
+  <footer class="site-foot">sintel — evening intel briefing on the AI paradigm shift. Generated from the nightly edition; not indexed while in preview.</footer>
+</div>
+</body>
+</html>
